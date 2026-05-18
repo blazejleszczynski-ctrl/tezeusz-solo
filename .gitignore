@@ -1,0 +1,8 @@
+# Secrets
+.env
+
+# Runtime data
+workspace/
+
+# Dependencies
+node_modules/
